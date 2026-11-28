@@ -1,0 +1,3 @@
+# Practical Task 7 - Linux Cron Configuration (runs every 5 minutes)
+# Install with: crontab cron/batch_pipeline.cron
+*/5 * * * * cd /path/to/ml-batch-prediction-pipeline && /path/to/.venv/bin/python batch_predict.py >> logs/batch_cron.log 2>&1
